@@ -1,5 +1,15 @@
 # Spatial Clustering Analysis in Hydrodynamic Simulations
 
+**Question:** Do two very different groups of objects follow the same spatial pattern, and can the rare group stand in for the common one?
+
+**Approach:** A Python pipeline that filters 1.9M+ records, measures how each group clusters in 3D, and tests how well the result holds up when positions are uncertain.
+
+**Result:** The rare group follows the same overall pattern but clusters up to 2x more strongly. The signal survives small position errors but not large ones.
+
+**Skills:** Python, spatial statistics, bootstrap resampling, Monte Carlo simulation, curve fitting, data visualization
+
+## The science
+
 Do massive black hole mergers cluster the same way galaxies do? This code measures the two-point correlation function of both in the Illustris-3 simulation and compares them from z = 0 to z = 2.
 
 Code for **Jarrett, Holley-Bockelmann & Scherrer (2026)**, *Comparing the Spatial Correlation of Binary Black Hole Mergers to Large-scale Structure through the Illustris Simulation*, The Astrophysical Journal, 1004, 251. [Paper](https://doi.org/10.3847/1538-4357/ae6fa2) | [arXiv](https://arxiv.org/abs/2507.11813)
