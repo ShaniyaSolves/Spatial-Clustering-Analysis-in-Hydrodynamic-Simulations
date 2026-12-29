@@ -8,6 +8,10 @@
 
 **Skills:** Python, spatial statistics, bootstrap resampling, Monte Carlo simulation, curve fitting, data visualization
 
+![Clustering strength of black hole mergers and galaxies in four time periods](figures/figure1.jpg)
+
+*Clustering strength vs. distance for the rare group (black hole mergers, blue) and the common group (galaxies, red). Higher means more tightly clustered. Figure 1 from [Jarrett et al. 2026](https://doi.org/10.3847/1538-4357/ae6fa2), CC BY 4.0.*
+
 ## The science
 
 Do massive black hole mergers cluster the same way galaxies do? This code measures the two-point correlation function of both in the Illustris-3 simulation and compares them from z = 0 to z = 2.
